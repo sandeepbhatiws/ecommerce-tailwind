@@ -16,7 +16,7 @@ function classNames(...classes) {
     return classes.filter(Boolean).join(' ')
 }
 
-// Master Branch
+// Master Branch name change to about us
 
 export default function Header() {
 
